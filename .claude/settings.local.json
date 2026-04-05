@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:arxiv.org)",
+      "Bash(git commit:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
